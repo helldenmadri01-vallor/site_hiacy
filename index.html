@@ -1,0 +1,691 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- SEO ESTRATÉGICO -->
+    <title>Agência Help | Video Maker Profissional e Produção Audiovisual em Goiânia</title>
+    <meta name="description" content="Especialista em Video Making de alta conversão, Design e Tráfego Pago. Transforme sua marca com produções cinematográficas da Agência Help. Marketing de Alta Performance.">
+    <meta name="keywords" content="Video Maker Goiânia, Produção Audiovisual, Gestão de Tráfego Pago, Design Gráfico, Marketing Digital, Marketing de Alta Performance, VSLs, Filmes Publicitários">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Urbanist:wght@800;900&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #FF007A;
+            --secondary: #FF9100;
+            --gradient: linear-gradient(135deg, #FF007A 0%, #FF9100 100%);
+            --dark: #050505;
+            --glass: rgba(255, 255, 255, 0.03);
+            --glass-border: rgba(255, 255, 255, 0.05);
+            --text-main: #FFFFFF;
+            --text-alt: #a0a0a0;
+        }
+
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        html { scroll-behavior: smooth; }
+
+        body {
+            background-color: var(--dark);
+            color: var(--text-main);
+            font-family: 'Outfit', sans-serif;
+            line-height: 1.7;
+            overflow-x: hidden;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ANIMAÇÕES MOTION */
+        @keyframes fadeInDown { from { opacity: 0; transform: translateY(-20px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes fadeInUp { from { opacity: 0; transform: translateY(40px); } to { opacity: 1; transform: translateY(0); } }
+        @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-12px); } 100% { transform: translateY(0px); } }
+        @keyframes glow { 0% { box-shadow: 0 0 10px rgba(255, 0, 122, 0.3); } 50% { box-shadow: 0 0 30px rgba(255, 145, 0, 0.6); } 100% { box-shadow: 0 0 10px rgba(255, 0, 122, 0.3); } }
+        @keyframes blobBounce { 0% { transform: scale(1) translate(0, 0); } 33% { transform: scale(1.1) translate(30px, -50px); } 66% { transform: scale(0.9) translate(-20px, 20px); } 100% { transform: scale(1) translate(0, 0); } }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: all 1s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .reveal.active {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .container { max-width: 1300px; margin: 0 auto; padding: 0 5%; position: relative; z-index: 2; }
+
+        /* CYBER GRID DE FUNDO */
+        .cyber-grid {
+            position: fixed;
+            top: 0; left: 0; width: 100vw; height: 100vh;
+            background-image: 
+                linear-gradient(rgba(255, 0, 122, 0.04) 1px, transparent 1px),
+                linear-gradient(90deg, rgba(255, 0, 122, 0.04) 1px, transparent 1px);
+            background-size: 60px 60px;
+            z-index: 0;
+            pointer-events: none;
+            transform: perspective(1000px) rotateX(60deg) translateY(-100px) translateZ(-200px);
+            animation: gridMove 15s linear infinite;
+        }
+
+        @keyframes gridMove {
+            0% { transform: perspective(1000px) rotateX(60deg) translateY(0) translateZ(-200px); }
+            100% { transform: perspective(1000px) rotateX(60deg) translateY(60px) translateZ(-200px); }
+        }
+
+        /* DECORATIVE BLOBS */
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(120px);
+            z-index: 0;
+            opacity: 0.5;
+            animation: blobBounce 20s infinite alternate;
+            pointer-events: none;
+        }
+        .blob-1 { top: -10%; left: -10%; width: 50vw; height: 50vw; background: rgba(255, 0, 122, 0.15); }
+        .blob-2 { bottom: -10%; right: -10%; width: 40vw; height: 40vw; background: rgba(255, 145, 0, 0.15); animation-delay: -10s; }
+
+        /* HERO SECTION - SPLIT 50/50 */
+        .hero {
+            position: relative;
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            overflow: hidden;
+        }
+
+        .hero-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            align-items: center;
+            width: 100%;
+            min-height: 100vh;
+            gap: 40px;
+        }
+
+        .hero-content { 
+            position: relative;
+            z-index: 10; 
+            padding: 100px 40px 100px 0;
+            animation: fadeInDown 1.2s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+        
+        .hero-content h1 {
+            font-family: 'Urbanist', sans-serif;
+            font-size: clamp(40px, 5.5vw, 85px);
+            font-weight: 900;
+            line-height: 1.05;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+            letter-spacing: -1px;
+        }
+
+        .hero-content h1 span {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+
+        .hero-content p {
+            font-size: 20px;
+            color: var(--text-alt);
+            margin-bottom: 45px;
+            max-width: 580px;
+            font-weight: 300;
+        }
+
+        /* Lado Direito: Foto Esfumaçada */
+        .hero-image-container {
+            position: relative;
+            height: 100vh;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            z-index: 5;
+            animation: fadeInUp 1.5s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .hero-image-container img {
+            height: 95%;
+            width: 100%;
+            object-fit: contain;
+            object-position: bottom center;
+            /* Efeito Esfumaçado Premium para Foto de Estúdio */
+            mask-image: radial-gradient(ellipse at center 40%, black 30%, transparent 80%);
+            -webkit-mask-image: radial-gradient(ellipse at center 40%, black 40%, transparent 75%);
+            filter: contrast(1.15) brightness(1.05) saturate(1.1);
+        }
+
+        /* Sobreposição Gradiente Escura para Fundir a Foto com Fundo */
+        .hero-image-container::after {
+            content: '';
+            position: absolute;
+            inset: 0;
+            background: linear-gradient(to right, var(--dark) 0%, transparent 25%), 
+                        linear-gradient(to top, var(--dark) 0%, transparent 20%);
+            pointer-events: none;
+            z-index: 2;
+        }
+
+        .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 12px;
+            padding: 20px 45px;
+            background: var(--gradient);
+            color: #fff;
+            text-decoration: none;
+            font-weight: 600;
+            border-radius: 60px;
+            font-size: 18px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            transition: all 0.4s ease;
+            animation: glow 4s infinite ease-in-out;
+            border: 1px solid rgba(255,255,255,0.1);
+        }
+
+        .cta-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px rgba(255, 0, 122, 0.5), inset 0 0 10px rgba(255,255,255,0.2);
+        }
+
+        .cta-btn i {
+            font-size: 22px;
+        }
+
+        /* SECTION TAG */
+        .section-tag {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 4px;
+            display: inline-block;
+            margin-bottom: 20px;
+            font-size: 14px;
+        }
+
+        /* SERVIÇO PRINCIPAL: VIDEO MAKER */
+        .section-video-maker {
+            padding: 140px 0;
+            position: relative;
+            background: #080808;
+            border-top: 1px solid var(--glass-border);
+            border-bottom: 1px solid var(--glass-border);
+        }
+
+        .video-highlight-grid {
+            display: grid;
+            grid-template-columns: 1fr 1.1fr;
+            gap: 80px;
+            align-items: center;
+        }
+
+        .video-text h2 {
+            font-family: 'Urbanist', sans-serif;
+            font-size: clamp(36px, 4vw, 56px);
+            margin-bottom: 30px;
+            line-height: 1.1;
+            text-transform: uppercase;
+            font-weight: 800;
+        }
+
+        .video-text p {
+            color: var(--text-alt); 
+            font-size: 18px; 
+            margin-bottom: 25px;
+            font-weight: 300;
+        }
+
+        .video-text strong {
+            color: var(--text-main);
+            font-weight: 500;
+        }
+
+        .video-preview-card {
+            position: relative;
+            border-radius: 20px;
+            overflow: hidden;
+            border: 1px solid var(--glass-border);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.8), 0 0 40px rgba(255, 0, 122, 0.1);
+            aspect-ratio: 16/9;
+            cursor: pointer;
+            group: card;
+        }
+
+        .video-preview-card img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+            transition: transform 0.8s cubic-bezier(0.16, 1, 0.3, 1), opacity 0.8s;
+            filter: brightness(0.8);
+        }
+
+        .video-preview-card:hover img {
+            transform: scale(1.08);
+            filter: brightness(0.6);
+        }
+
+        .play-icon-wrapper {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            width: 100px;
+            height: 100px;
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(10px);
+            -webkit-backdrop-filter: blur(10px);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.4s ease;
+            animation: float 4s infinite ease-in-out;
+        }
+
+        .video-preview-card:hover .play-icon-wrapper {
+            background: var(--primary);
+            border-color: transparent;
+            transform: translate(-50%, -50%) scale(1.1);
+            box-shadow: 0 0 30px rgba(255, 0, 122, 0.6);
+        }
+
+        .play-icon {
+            font-size: 36px;
+            color: #fff;
+            margin-left: 6px;
+        }
+
+        /* LOGOS CLIENTES - FUTURISTIC MARQUEE */
+        .clients-section {
+            padding: 120px 0;
+            background: linear-gradient(180deg, var(--dark) 0%, rgba(10,10,10,0.9) 100%);
+            position: relative;
+            z-index: 2;
+        }
+
+        .clients-header {
+            text-align: center;
+            margin-bottom: 70px;
+        }
+
+        .clients-header h2 {
+            font-family: 'Urbanist', sans-serif;
+            font-size: clamp(32px, 3.5vw, 44px);
+            text-transform: uppercase;
+            font-weight: 800;
+        }
+
+        .clients-marquee-wrapper {
+            width: 100%;
+            overflow: hidden;
+            position: relative;
+            padding: 30px 0;
+            mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+            -webkit-mask-image: linear-gradient(to right, transparent, black 15%, black 85%, transparent);
+        }
+
+        .clients-marquee {
+            display: flex;
+            width: max-content;
+            animation: marquee 35s linear infinite;
+        }
+
+        .clients-marquee:hover {
+            animation-play-state: paused;
+        }
+
+        @keyframes marquee {
+            0% { transform: translateX(0); }
+            100% { transform: translateX(-50%); }
+        }
+
+        .client-logo {
+            padding: 0 50px;
+            filter: grayscale(1) opacity(0.4) drop-shadow(0 0 0 transparent);
+            transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1);
+            display: flex;
+            align-items: center;
+            cursor: crosshair;
+        }
+
+        .client-logo:hover {
+            filter: grayscale(0) opacity(1) drop-shadow(0 0 20px rgba(255, 0, 122, 0.4));
+            transform: scale(1.15) translateY(-5px);
+        }
+
+        .client-logo img {
+            max-width: 160px;
+            height: auto;
+            max-height: 70px;
+            object-fit: contain;
+        }
+
+        /* SERVIÇOS COMPLEMENTARES */
+        .extra-services {
+            padding: 140px 0;
+            background: linear-gradient(180deg, #050505 0%, #0a0a0a 100%);
+            position: relative;
+        }
+
+        .service-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 70px;
+        }
+
+        .service-card {
+            background: rgba(5, 5, 5, 0.8);
+            padding: 60px 40px;
+            border-radius: 20px;
+            position: relative;
+            overflow: hidden;
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.6s;
+            z-index: 1;
+            border: 1px solid rgba(255,255,255,0.03);
+        }
+        
+        /* Borda animada neon */
+        .service-card::before {
+            content: '';
+            position: absolute;
+            top: -50%; left: -50%; right: -50%; bottom: -50%;
+            background: conic-gradient(from 0deg, transparent 70%, var(--primary) 85%, var(--secondary) 100%);
+            z-index: -1;
+            animation: spin 3s linear infinite;
+            opacity: 0;
+            transition: opacity 0.5s;
+        }
+
+        .service-card::after {
+            content: '';
+            position: absolute;
+            inset: 1px;
+            background: #080808;
+            border-radius: 19px;
+            z-index: -1;
+        }
+
+        @keyframes spin { 100% { transform: rotate(360deg); } }
+
+        .service-card:hover {
+            transform: translateY(-15px) scale(1.02);
+            box-shadow: 0 30px 60px rgba(0,0,0,0.9), 0 0 40px rgba(255, 0, 122, 0.15);
+            border-color: transparent;
+        }
+        
+        .service-card:hover::before {
+            opacity: 1;
+        }
+
+        .service-card i {
+            font-size: 46px;
+            margin-bottom: 30px;
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            display: inline-block;
+        }
+        
+        .service-card h3 {
+            font-family: 'Urbanist', sans-serif;
+            font-size: 26px;
+            font-weight: 800;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .service-card p {
+            color: var(--text-alt);
+            font-weight: 300;
+        }
+
+        /* FOOTER & FINAL CTA */
+        .footer-cta {
+            padding: 150px 0;
+            text-align: center;
+            background: radial-gradient(circle at center, rgba(255, 0, 122, 0.08) 0%, transparent 60%);
+            position: relative;
+            border-top: 1px solid var(--glass-border);
+        }
+
+        .footer-cta h2 {
+            font-family: 'Urbanist', sans-serif;
+            font-size: clamp(36px, 5vw, 65px);
+            margin-bottom: 20px;
+            text-transform: uppercase;
+            font-weight: 900;
+            letter-spacing: -1px;
+        }
+
+        .footer-cta h2 span {
+            background: var(--gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .footer-cta p {
+            font-size: 22px; 
+            color: var(--text-alt); 
+            margin-bottom: 50px;
+            font-weight: 300;
+        }
+
+        .btn-whatsapp {
+            background: linear-gradient(135deg, #1bd741 0%, #128c7e 100%);
+            box-shadow: 0 10px 30px rgba(37, 211, 102, 0.3);
+            animation: none;
+        }
+
+        .btn-whatsapp:hover {
+            box-shadow: 0 15px 40px rgba(37, 211, 102, 0.5), inset 0 0 10px rgba(255,255,255,0.2);
+            transform: translateY(-5px);
+        }
+
+        footer {
+            padding: 40px 0;
+            text-align: center;
+            border-top: 1px solid var(--glass-border);
+            color: var(--text-alt);
+            font-size: 14px;
+            background: #020202;
+        }
+
+        /* RESPONSIVIDADE */
+        @media (max-width: 1024px) {
+            .hero-grid { grid-template-columns: 1fr; text-align: center; gap: 0; min-height: auto; padding-top: 80px; }
+            .hero-content { order: 2; padding: 40px 5%; margin: 0 auto; }
+            .hero-image-container { order: 1; height: 50vh; }
+            .hero-image-container img { mask-image: linear-gradient(to top, transparent 0%, black 30%); -webkit-mask-image: linear-gradient(to top, transparent 0%, black 30%); object-position: center bottom;}
+            .video-highlight-grid { grid-template-columns: 1fr; }
+            .video-text { text-align: center; }
+            .hero-content p { margin-left: auto; margin-right: auto; }
+        }
+        
+        @media (max-width: 768px) {
+            .clients-grid { grid-template-columns: repeat(3, 1fr); }
+            .service-card { padding: 40px 30px; }
+        }
+        
+        @media (max-width: 480px) {
+            .clients-grid { grid-template-columns: repeat(2, 1fr); }
+            .footer-cta p { font-size: 18px; }
+            .cta-btn { font-size: 16px; padding: 16px 32px; }
+        }
+    </style>
+</head>
+<body>
+    
+    <!-- Grid Cyberpunk de Fundo -->
+    <div class="cyber-grid"></div>
+
+    <!-- Blobs Decorativos para Atmosfera Premium -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <img src="LOGO_AGENCIA_BRANCA.png" alt="Logo Agência Help" style="width: 200px; margin-bottom: 30px;">
+                    <h1>Sua Marca em <br><span>Movimento Profissional</span></h1>
+                    <p>Estrategista Audiovisual em Goiânia focado em criar vídeos cinematográficos que capturam a atenção e convertem desconhecidos em clientes de alto valor.</p>
+                    <a href="https://wa.me/5562984198247?text=Olá%20Hiacy%2C%20vim%20do%20site%2C%20quero%20contratar%20o%20serviço%20da%20Agência%20Help." class="cta-btn" target="_blank">
+                        <i class="fa-brands fa-whatsapp"></i> Falar com Hiacy
+                    </a>
+                </div>
+                <div class="hero-image-container">
+                    <!-- FOTO DO EMPRESÁRIO HIACY COM EFEITO ESTÚDIO/ESFUMAÇADO -->
+                    <img src="FOTO_HIACY.jpeg" alt="Hiacy - Especialista em Vídeos e Marketing Digital">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROTAGONISMO: VIDEO MAKER -->
+    <section class="section-video-maker">
+        <div class="container">
+            <div class="video-highlight-grid">
+                <div class="video-text reveal">
+                    <span class="section-tag">Core Business</span>
+                    <h2>Produção Audiovisual Cinematográfica</h2>
+                    <p>
+                        Na Agência Help, o vídeo não é um detalhe, é a estratégia. Desenvolvemos desde <strong>Reels de alto engajamento</strong> até <strong>Filmes Publicitários</strong> e <strong>VSLs persuasivas</strong>.
+                    </p>
+                    <p style="margin-bottom: 40px;">
+                        Combinamos técnica cinematográfica impecável com gatilhos mentais de vendas precisos para garantir que seu conteúdo não seja apenas assistido, mas que <strong>gere faturamento real e escala.</strong>
+                    </p>
+                    <a href="https://wa.me/5562984198247?text=Ol%C3%A1%20Hiacy%2C%20vim%20do%20site%2C%20quero%20contratar%20o%20servi%C3%A7o%20da%20Ag%C3%AAncia%20Help." class="cta-btn" target="_blank" style="background: transparent; border: 2px solid var(--primary); animation: none; box-shadow: none;">
+                        <i class="fa-solid fa-play"></i> Ver Portfólio
+                    </a>
+                </div>
+                <div class="video-preview-card reveal" style="transition-delay: 0.2s;">
+                    <img src="https://images.unsplash.com/photo-1536240478700-b869070f9279?auto=format&fit=crop&q=80&w=1000" alt="Exemplo de Vídeo Profissional na Gravação">
+                    <div class="play-icon-wrapper">
+                        <i class="fa-solid fa-play play-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PORTFÓLIO DE MARCAS (PROVA SOCIAL) -->
+    <section class="clients-section">
+        <div class="container">
+            <div class="clients-header reveal">
+                <span class="section-tag">Autoridade</span>
+                <h2>Quem Confia na Nossa Ajuda</h2>
+            </div>
+            <div class="clients-marquee-wrapper reveal" style="transition-delay: 0.2s;">
+                <div class="clients-marquee">
+                    <!-- Set 1 -->
+                    <div class="client-logo"><img src="logos%20clientes/Logo%20Max%20&%20Luan%20PNG-01.png" alt="Max & Luan"></div>
+                    <div class="client-logo"><img src="logos%20clientes/Logo%202025.png" alt="Ana Paula Prado"></div>
+                    <div class="client-logo"><img src="logos%20clientes/LOGO%20APP%20CENOGRAFIA.png" alt="APP Cenografia"></div>
+                    <div class="client-logo"><img src="logos%20clientes/Logo%20bem%20bolado%20.png" alt="Bem Bolado"></div>
+                    <div class="client-logo"><img src="logos%20clientes/LOGO%20BRENO.png" alt="Breno"></div>
+                    <div class="client-logo"><img src="logos%20clientes/Logo%20Ds%20Motors.png" alt="DS Motors"></div>
+                    <div class="client-logo"><img src="logos%20clientes/LOGO%20ILUMINE.png" alt="Ilumine"></div>
+                    
+                    <!-- Set 2 (Cópia para efeito infinito) -->
+                    <div class="client-logo"><img src="logos%20clientes/Logo%20Max%20&%20Luan%20PNG-01.png" alt="Max & Luan"></div>
+                    <div class="client-logo"><img src="logos%20clientes/Logo%202025.png" alt="Ana Paula Prado"></div>
+                    <div class="client-logo"><img src="logos%20clientes/LOGO%20APP%20CENOGRAFIA.png" alt="APP Cenografia"></div>
+                    <div class="client-logo"><img src="logos%20clientes/Logo%20bem%20bolado%20.png" alt="Bem Bolado"></div>
+                    <div class="client-logo"><img src="logos%20clientes/LOGO%20BRENO.png" alt="Breno"></div>
+                    <div class="client-logo"><img src="logos%20clientes/Logo%20Ds%20Motors.png" alt="DS Motors"></div>
+                    <div class="client-logo"><img src="logos%20clientes/LOGO%20ILUMINE.png" alt="Ilumine"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- COMPLEMENTOS ESTRATÉGICOS -->
+    <section class="extra-services">
+        <div class="container">
+            <div class="clients-header reveal">
+                <span class="section-tag">Ecossistema</span>
+                <h2>Soluções que Potencializam o Vídeo</h2>
+            </div>
+            <div class="service-grid">
+                <div class="service-card reveal" style="transition-delay: 0.1s;">
+                    <i class="fa-solid fa-chart-line"></i>
+                    <h3>Tráfego Pago Elite</h3>
+                    <p>Não basta ter um vídeo incrível, ele precisa ser visto pelo público certo. Gestão avançada de anúncios no <strong>Meta</strong> e <strong>Google Ads</strong> focada exclusivamente no retorno sobre investimento.</p>
+                </div>
+                <div class="service-card reveal" style="transition-delay: 0.3s;">
+                    <i class="fa-solid fa-pen-nib"></i>
+                    <h3>Design Estratégico</h3>
+                    <p>Identidades visuais e criativos estáticos premium que conversam com a qualidade das suas produções em vídeo, garantindo coesão e sofisticação para sua marca em todos os canais.</p>
+                </div>
+                <div class="service-card reveal" style="transition-delay: 0.5s;">
+                    <i class="fa-solid fa-mobile-screen-button"></i>
+                    <h3>Social Media 360º</h3>
+                    <p>Posicionamento de marca e gestão de canais para transformar suas redes sociais em vitrines de autoridade inquestionável, educando e convertendo sua audiência de forma previsível.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FINAL CTA -->
+    <section class="footer-cta">
+        <div class="container reveal">
+            <h2>O Próximo Case de <br><span>Sucesso é o seu.</span></h2>
+            <p>Clique abaixo e agende uma consultoria estratégica para o seu projeto.</p>
+            <a href="https://wa.me/5562984198247?text=Ol%C3%A1%20Hiacy%2C%20vim%20do%20site%2C%20quero%20contratar%20o%20servi%C3%A7o%20da%20Ag%C3%AAncia%20Help." class="cta-btn btn-whatsapp" target="_blank">
+                <i class="fa-brands fa-whatsapp"></i> Falar com Hiacy Agora
+            </a>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 Agência Help - Estratégia Audiovisual de Alta Performance. Goiânia-GO.</p>
+        </div>
+    </footer>
+
+    <!-- INTERSECTION OBSERVER FOR SCROLL ANIMATIONS -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const reveals = document.querySelectorAll('.reveal');
+
+            const revealOptions = {
+                threshold: 0.15,
+                rootMargin: "0px 0px -50px 0px"
+            };
+
+            const revealOnScroll = new IntersectionObserver(function(
+                entries,
+                observer
+            ) {
+                entries.forEach(entry => {
+                    if (!entry.isIntersecting) {
+                        return;
+                    } else {
+                        entry.target.classList.add('active');
+                        observer.unobserve(entry.target);
+                    }
+                });
+            }, revealOptions);
+
+            reveals.forEach(reveal => {
+                revealOnScroll.observe(reveal);
+            });
+        });
+    </script>
+</body>
+</html>
